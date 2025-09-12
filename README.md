@@ -1,5 +1,5 @@
-## Hi there 👋
-# 👨‍💻 Hey there, I'm Fahad-ul-Islam!  
+
+## 👨‍💻 Hey there, I'm Fahad-ul-Islam!  
 
 Welcome to my GitHub profile 🚀  
 I'm passionate about coding, problem-solving, and constantly learning new things in the tech world.  
@@ -11,7 +11,10 @@ I'm passionate about coding, problem-solving, and constantly learning new things
 - 🛠 Building small projects to sharpen my coding skills  
 - 💡 Interested in **open-source collaboration** and beginner-friendly projects  
 - 📚 Improving my **problem-solving skills** with coding challenges  
-- ⚡ Fun fact: I actually enjoy debugging (weird, right? 😅)  
+- ⚡ Fun fact: I actually enjoy debugging (weird, right? 😅)
+
+- <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/75851313/151668395-5591532b-28da-46a6-9476-7c9694bcb60e.gif">
+
 
 ---
 
