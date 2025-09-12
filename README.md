@@ -6,14 +6,14 @@ I'm passionate about coding, problem-solving, and constantly learning new things
 
 ---
 
+
+- <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/75851313/151668395-5591532b-28da-46a6-9476-7c9694bcb60e.gif">
 ## 🔥 What I’m Up To
 - 🌱 Currently exploring **Python, Web Development & Networking**  
 - 🛠 Building small projects to sharpen my coding skills  
 - 💡 Interested in **open-source collaboration** and beginner-friendly projects  
 - 📚 Improving my **problem-solving skills** with coding challenges  
 - ⚡ Fun fact: I actually enjoy debugging (weird, right? 😅)
-
-- <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/75851313/151668395-5591532b-28da-46a6-9476-7c9694bcb60e.gif">
 
 
 ---
