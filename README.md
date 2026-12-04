@@ -4,14 +4,10 @@
   <img src="https://img.shields.io/badge/FAST--NUCES-Computer%20Science-1D4ED8?style=for-the-badge" alt="FAST NUCES Computer Science" />
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-0891B2?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity" />
   <a href="https://github.com/fahad-ul-islam"><img src="https://img.shields.io/badge/GitHub-fahad--ul--islam-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-
-  <img src="https://komarev.com/ghpvc/?username=fahad-ul-islam&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge" alt="Profile views"/>
-
-  
 </p></div>whoami 👨‍💻
 I'm Fahad, a Computer Science undergraduate at FAST-NUCES, Karachi.
 
-I'm interested in the technical side of computing , how software works internally, how systems communicate, and how vulnerabilities can be understood and secured.
+I'm interested in the technical side of computing — how software works internally, how systems communicate, and how vulnerabilities can be understood and secured.
 
 Most of my learning happens through coursework, hands-on experimentation and building things myself. Lately, I've been spending more time on cybersecurity, networking and low-level programming.
 
@@ -19,47 +15,47 @@ Outside development, I also work with video editing and motion graphics. I enjoy
 ⚡ What I'm working on
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🔐 Cybersecurity</h3>
-      <ul>
-        <li>Security fundamentals</li>
-        <li>Networking and network security</li>
-        <li>Hands-on security labs</li>
-        <li>Understanding vulnerabilities</li>
-        <li>Linux and security tooling</li>
-      </ul>
+    <td width="50%" valign="top" align="center">
+      <h3 align="center">🔐 Cybersecurity</h3>
+      <p align="center">
+        Security fundamentals<br />
+        Networking &amp; network security<br />
+        Hands-on security labs<br />
+        Understanding vulnerabilities<br />
+        Linux &amp; security tooling
+      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ Systems &amp; Programming</h3>
-      <ul>
-        <li>C and C++ programming</li>
-        <li>x86 Assembly</li>
-        <li>Memory and low-level operations</li>
-        <li>Operating systems</li>
-        <li>Data structures and algorithms</li>
-      </ul>
+    <td width="50%" valign="top" align="center">
+      <h3 align="center">⚙️ Systems &amp; Programming</h3>
+      <p align="center">
+        C and C++ programming<br />
+        x86 Assembly<br />
+        Memory &amp; low-level operations<br />
+        Operating systems<br />
+        Data structures &amp; algorithms
+      </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Software Development</h3>
-      <ul>
-        <li>Python</li>
-        <li>Web development</li>
-        <li>Problem-solving</li>
-        <li>Git and version control</li>
-        <li>Writing and debugging code</li>
-      </ul>
+    <td width="50%" valign="top" align="center">
+      <h3 align="center">🌐 Software Development</h3>
+      <p align="center">
+        Python<br />
+        Web development<br />
+        Problem-solving<br />
+        Git &amp; version control<br />
+        Writing and debugging code
+      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎬 Creative Production</h3>
-      <ul>
-        <li>Video editing</li>
-        <li>Motion graphics</li>
-        <li>Visual storytelling</li>
-        <li>Transitions and compositing</li>
-        <li>Adobe Premiere Pro &amp; After Effects</li>
-      </ul>
+    <td width="50%" valign="top" align="center">
+      <h3 align="center">🎬 Creative Production</h3>
+      <p align="center">
+        Video editing<br />
+        Motion graphics<br />
+        Visual storytelling<br />
+        Transitions &amp; compositing<br />
+        Adobe Premiere Pro &amp; After Effects
+      </p>
     </td>
   </tr>
 </table>🛠️ Build & Tools
@@ -90,10 +86,7 @@ Programming languages
 - Better software design and debugging practices
 I'm also working through Google Cybersecurity Certificate material and building up my practical knowledge alongside university coursework.
 📊 GitHub Activity
-<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahad-ul-islam&theme=github_dark" width="100%" alt="GitHub profile activity summary" />
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fahad-ul-islam&theme=tokyonight&hide_border=true&background=0D1117" width="70%" alt="GitHub contribution streak" /></div>🐍 Contributions
+<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahad-ul-islam&theme=github_dark" width="100%" alt="GitHub profile activity summary" /></div>🐍 Contributions
 <div align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahad-ul-islam/fahad-ul-islam/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fahad-ul-islam/fahad-ul-islam/output/github-contribution-grid-snake.svg" />
