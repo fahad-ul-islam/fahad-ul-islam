@@ -4,10 +4,14 @@
   <img src="https://img.shields.io/badge/FAST--NUCES-Computer%20Science-1D4ED8?style=for-the-badge" alt="FAST NUCES Computer Science" />
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-0891B2?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity" />
   <a href="https://github.com/fahad-ul-islam"><img src="https://img.shields.io/badge/GitHub-fahad--ul--islam-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+
+  <img src="https://komarev.com/ghpvc/?username=fahad-ul-islam&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge" alt="Profile views"/>
+
+  
 </p></div>whoami 👨‍💻
 I'm Fahad, a Computer Science undergraduate at FAST-NUCES, Karachi.
 
-I'm interested in the technical side of computing — how software works internally, how systems communicate, and how vulnerabilities can be understood and secured.
+I'm interested in the technical side of computing , how software works internally, how systems communicate, and how vulnerabilities can be understood and secured.
 
 Most of my learning happens through coursework, hands-on experimentation and building things myself. Lately, I've been spending more time on cybersecurity, networking and low-level programming.
 
